@@ -1,5 +1,17 @@
 [
   {
+    "title": "Старшина+",
+    "description": "Military Property Management System",
+    "previewImage": "previews/starshina-plus.jpeg",
+    "buttons": [
+      {
+        "text": "Request Demo",
+        "type": "primary",
+        "link": "mailto:demo@arxalex.com"
+      }
+    ]
+  },
+  {
     "title": "priceapp",
     "description": "Mobile application that help find best price",
     "previewImage": "previews/priceapp.png",
