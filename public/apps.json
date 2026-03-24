@@ -5,9 +5,9 @@
     "previewImage": "previews/starshina-plus.jpeg",
     "buttons": [
       {
-        "text": "Request Demo",
+        "text": "View",
         "type": "primary",
-        "link": "mailto:info@arxalex.com"
+        "link": "starshina-plus-landing"
       }
     ]
   },
