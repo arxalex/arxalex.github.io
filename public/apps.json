@@ -1,5 +1,20 @@
 [
   {
+    "title": "FlatWire",
+    "description": "Apartment Electrical Wiring Design",
+    "previewImage": "previews/flatwire.jpg",
+    "buttons": [
+      {
+        "text": "Open",
+        "type": "primary",
+        "link": "https://flatwire.arxalex.com"
+      }
+    ],
+    "tags": [
+      "featured"
+    ]
+  },
+  {
     "title": "Старшина+",
     "description": "Military Property Management System",
     "previewImage": "previews/starshina-plus.jpeg",
@@ -32,7 +47,9 @@
         "link": "https://github.com/arxalex/priceapp.Mobile"
       }
     ],
-    "tags": ["featured"]
+    "tags": [
+      "featured"
+    ]
   },
   {
     "title": "pharminal",
@@ -50,7 +67,9 @@
         "link": "https://github.com/arxalex/pharminal"
       }
     ],
-    "tags": ["featured"]
+    "tags": [
+      "featured"
+    ]
   },
   {
     "title": "Secret Santa",
@@ -68,7 +87,9 @@
         "link": "https://github.com/arxalex/secret-santa"
       }
     ],
-    "tags": ["popular"]
+    "tags": [
+      "popular"
+    ]
   },
   {
     "title": "Spy Game",
@@ -86,7 +107,9 @@
         "link": "https://github.com/arxalex/spy-game-client"
       }
     ],
-    "tags": ["new"]
+    "tags": [
+      "new"
+    ]
   },
   {
     "title": "Notes",

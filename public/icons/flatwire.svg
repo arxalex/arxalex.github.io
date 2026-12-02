@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="fwNodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <!-- Royal Cobalt Blueprint Badge -->
+  <rect width="64" height="64" rx="14" fill="#1749C9" />
+  <!-- Architectural Apartment Perimeter Walls + CAD Doorway Swing Arc -->
+  <path
+    d="M31.5 14 H15 V50 H24.5 V39.5 C30.5 39.5 35 44 35 50 H44.5"
+    stroke="#FFFFFF"
+    stroke-width="4"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <!-- Right Wall + Lightning Electrical Wire Trace -->
+  <path
+    d="M50 40.5 V14 H37 L27.5 30 H40 L34.2 42"
+    stroke="#FFFFFF"
+    stroke-width="4"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <!-- Warm Amber Power Node Glow & Dot -->
+  <circle cx="50" cy="49" r="10.5" fill="url(#fwNodeGlow)" />
+  <circle cx="50" cy="49" r="5.6" fill="#F59E0B" />
+</svg>

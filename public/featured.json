@@ -1,5 +1,17 @@
 [
   {
+    "title": "FlatWire",
+    "description": "Apartment Electrical Wiring Design, 3D Visualization & Cost Estimator",
+    "icon": "icons/flatwire.svg",
+    "buttons": [
+      {
+        "text": "Open",
+        "type": "primary",
+        "link": "https://flatwire.arxalex.com"
+      }
+    ]
+  },
+  {
     "title": "priceapp",
     "description": "Mobile application that help find best price",
     "icon": "icons/priceapp.svg",
