@@ -2,31 +2,124 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Arxalex</title>
+  <title>Arxalex — Web &amp; Mobile Apps</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta name="title" content='Arxalex'/>
-  <meta name="description" content="Personal portfolio and applications by Arxalex">
-  <meta name="keywords" content="arxalex, portfolio, web development, mobile apps, applications">
+  <meta name="description" content="Minimalist showcase of web and mobile applications built by Arxalex, including FlatWire, Старшина+, priceapp, pharminal, and utility web apps.">
+  <meta name="keywords" content="arxalex, apps, web apps, mobile apps, FlatWire, priceapp, pharminal, Старшина+">
   <meta name="author" content="Arxalex">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="canonical" href="https://arxalex.com/">
 
   <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="Arxalex">
-  <meta property="og:description" content="Personal portfolio and applications by Arxalex">
-  <meta property="og:image" content="/assets/arxalex_preview.jpeg">
-  <meta property="og:url" content="https://arxalex.com">
+  <meta property="og:site_name" content="Arxalex">
+  <meta property="og:title" content="Arxalex — Web &amp; Mobile Apps">
+  <meta property="og:description" content="Web and mobile applications built by Arxalex — FlatWire, Старшина+, priceapp, pharminal, and more.">
+  <meta property="og:image" content="https://arxalex.com/assets/arxalex_preview.jpeg">
+  <meta property="og:image:alt" content="Arxalex Apps">
+  <meta property="og:url" content="https://arxalex.com/">
   <meta property="og:type" content="website">
 
   <!-- Twitter Card Meta Tags -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="Arxalex">
-  <meta property="twitter:description" content="Personal portfolio and applications by Arxalex">
-  <meta property="twitter:image" content="arxalex_preview.jpeg">
-  <meta property="twitter:url" content="https://arxalex.com/"/>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Arxalex — Web &amp; Mobile Apps">
+  <meta name="twitter:description" content="Web and mobile applications built by Arxalex — FlatWire, Старшина+, priceapp, pharminal, and more.">
+  <meta name="twitter:image" content="https://arxalex.com/assets/arxalex_preview.jpeg">
+  <meta name="twitter:url" content="https://arxalex.com/">
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="icon" type="image/x-icon" href="favicon.png">
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://arxalex.com/#website",
+        "url": "https://arxalex.com/",
+        "name": "Arxalex",
+        "description": "Web and mobile applications built by Arxalex.",
+        "publisher": { "@id": "https://arxalex.com/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://arxalex.com/#person",
+        "name": "Oleksandr Yushchenko",
+        "alternateName": ["Arxalex", "Олександр Ющенко"],
+        "url": "https://arxalex.com/",
+        "sameAs": [
+          "https://github.com/arxalex",
+          "https://linkedin.com/in/arxalex",
+          "https://instagram.com/arxalex"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Arxalex Applications",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "FlatWire",
+              "description": "Apartment Electrical Wiring Design, 3D Visualization & Cost Estimator",
+              "url": "https://flatwire.arxalex.com/",
+              "applicationCategory": "DesignApplication",
+              "operatingSystem": "Web"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Старшина+",
+              "description": "Military Property Management System",
+              "url": "https://apps.arxalex.com/starshina-plus-landing/",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "priceapp",
+              "description": "Mobile application that helps find the best price",
+              "url": "https://apps.apple.com/ua/app/priceapp/id6466097932",
+              "applicationCategory": "ShoppingApplication",
+              "operatingSystem": "iOS, Android"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "pharminal",
+              "description": "Organize Your Home Pharmacy Effortlessly",
+              "url": "https://apps.apple.com/ua/app/pharminal/id6739819767",
+              "applicationCategory": "HealthApplication",
+              "operatingSystem": "iOS"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <app-root></app-root>

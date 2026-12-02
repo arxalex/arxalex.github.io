@@ -1,0 +1,43 @@
+[
+  {
+    "title": "FlatWire",
+    "description": "Проєктування електропроводки квартири, 3D-візуалізація та кошторис",
+    "icon": "icons/flatwire.svg",
+    "buttons": [
+      {
+        "text": "Відкрити",
+        "type": "primary",
+        "link": "https://flatwire.arxalex.com"
+      }
+    ]
+  },
+  {
+    "title": "priceapp",
+    "description": "Мобільний застосунок для пошуку найкращих цін",
+    "icon": "icons/priceapp.svg",
+    "buttons": [
+      {
+        "text": "",
+        "type": "app-store",
+        "link": "https://apps.apple.com/ua/app/priceapp/id6466097932"
+      },
+      {
+        "text": "",
+        "type": "play-market",
+        "link": "https://play.google.com/store/apps/details?id=co.arxalex.priceapp"
+      }
+    ]
+  },
+  {
+    "title": "pharminal",
+    "description": "Зручна організація домашньої аптечки",
+    "icon": "icons/pharminal.svg",
+    "buttons": [
+      {
+        "text": "",
+        "type": "app-store",
+        "link": "https://apps.apple.com/ua/app/pharminal/id6739819767"
+      }
+    ]
+  }
+]

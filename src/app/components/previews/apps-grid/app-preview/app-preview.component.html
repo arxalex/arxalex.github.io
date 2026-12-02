@@ -1,13 +1,33 @@
-<article class="card rounded-4 border-light shadow bg-light">
-  <img class="card-img-top rounded-top-4" [src]="appPreviewModel.previewImage" [alt]="appPreviewModel.title">
-  <div class="tags">
-    @for (tag of appPreviewModel.tags; track tag) {
-      <span class="badge me-1 text-secondary border bg-blur">{{ tag }}</span>
+<article class="app-card">
+  <a class="app-media"
+     [href]="primaryLink"
+     target="_blank"
+     rel="noopener noreferrer"
+     [attr.aria-label]="i18n.t().openPrefix + ' ' + appPreviewModel.title">
+    <img class="app-media-img"
+         [src]="appPreviewModel.previewImage"
+         [alt]="appPreviewModel.title + ' preview'"
+         width="640"
+         height="360"
+         [attr.loading]="priority ? 'eager' : 'lazy'"
+         decoding="async">
+    @if (appPreviewModel.tags?.length) {
+      <div class="app-tags">
+        @for (tag of appPreviewModel.tags; track tag) {
+          <span [class]="'app-tag app-tag--' + tag + ' bg-blur'">
+            <span class="app-tag-dot" aria-hidden="true"></span>
+            {{ i18n.tagLabel(tag) }}
+          </span>
+        }
+      </div>
     }
-  </div>
-  <div class="card-body">
-    <h5 class="card-title mb-3">{{ appPreviewModel.title }}</h5>
-    <p class="card-text">{{ appPreviewModel.description }}</p>
-    <app-buttons-inline [buttons]="appPreviewModel.buttons"/>
+  </a>
+
+  <div class="app-body">
+    <h3 class="app-title">{{ appPreviewModel.title }}</h3>
+    <p class="app-desc">{{ appPreviewModel.description }}</p>
+    <div class="app-actions">
+      <app-buttons-inline [buttons]="appPreviewModel.buttons"/>
+    </div>
   </div>
 </article>

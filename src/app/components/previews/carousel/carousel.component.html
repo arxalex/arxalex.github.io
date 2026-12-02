@@ -1,32 +1,45 @@
-<div id="mainCarousel" class="carousel carousel-dark carousel-fade" data-bs-ride="carousel">
-  <div class="carousel-indicators">
-    @for (item of carouselItems; track item; let i = $index) {
-      <button type="button"
-              data-bs-target="#mainCarousel"
-              [attr.data-bs-slide-to]="i"
-              [class.active]="i === 0"
-              [attr.aria-current]="i === 0">
+<div class="featured-carousel"
+     (mouseenter)="setPaused(true)"
+     (mouseleave)="setPaused(false)">
+  <div class="featured-shell">
+    @for (item of carouselItems(); track item.title; let i = $index) {
+      <div class="featured-slide-wrap"
+           [class.active]="i === activeIndex()"
+           [attr.aria-hidden]="i !== activeIndex()">
+        <app-carousel-item [item]="item" [priority]="i === 0"/>
+      </div>
+    }
+
+    @if (carouselItems().length > 1) {
+      <button class="featured-nav featured-nav-prev"
+              type="button"
+              (click)="prev()"
+              [attr.aria-label]="i18n.t().prevFeatured">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M10 3.5L5.5 8 10 12.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <button class="featured-nav featured-nav-next"
+              type="button"
+              (click)="next()"
+              [attr.aria-label]="i18n.t().nextFeatured">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M6 3.5L10.5 8 6 12.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
       </button>
     }
   </div>
 
-  <div class="carousel-inner rounded-5 shadow-lg">
-    @for (item of carouselItems; track item; let i = $index) {
-      <div class="carousel-item"
-           [class.active]="i === 0">
-        <app-carousel-item
-          [item]="item">
-        </app-carousel-item>
-      </div>
-    }
-  </div>
-
-  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
+  @if (carouselItems().length > 1) {
+    <div class="featured-indicators">
+      @for (item of carouselItems(); track item.title; let i = $index) {
+        <button type="button"
+                [class.active]="i === activeIndex()"
+                [attr.aria-current]="i === activeIndex() ? 'true' : null"
+                [attr.aria-label]="i18n.t().showPrefix + ' ' + item.title"
+                (click)="goTo(i)">
+        </button>
+      }
+    </div>
+  }
 </div>

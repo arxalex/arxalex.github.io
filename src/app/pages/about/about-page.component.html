@@ -1,0 +1,21 @@
+<section class="about-section app-container">
+  <div class="about-wrap">
+    <a routerLink="/" class="back-link">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M12.5 8h-9m0 0L7 4.5M3.5 8 7 11.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>{{ i18n.t().navApps }}</span>
+    </a>
+
+    <article class="about-card">
+      <h1 class="about-title">{{ i18n.t().aboutHeading }}</h1>
+      <p class="about-lead">{{ i18n.t().aboutLead }}</p>
+      <p class="about-body">{{ i18n.t().aboutBody }}</p>
+
+      <div class="about-contact">
+        <span class="about-contact-label">{{ i18n.t().aboutContactLabel }}</span>
+        <a href="mailto:info@arxalex.com" class="about-email">info&#64;arxalex.com</a>
+      </div>
+    </article>
+  </div>
+</section>

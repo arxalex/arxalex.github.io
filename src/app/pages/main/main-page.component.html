@@ -1,9 +1,11 @@
-<section id="home" class="hero text-center">
-  <div class="container mt-3">
+<h1 class="visually-hidden">{{ i18n.t().siteTitle }}</h1>
+
+<section id="home" class="hero" [attr.aria-label]="i18n.t().featuredLabel">
+  <div class="app-container">
     <app-carousel/>
   </div>
 </section>
 
-<section id="apps" class="container">
+<section id="apps" class="apps-section app-container" [attr.aria-label]="i18n.t().appsLabel">
   <app-apps-grid/>
 </section>

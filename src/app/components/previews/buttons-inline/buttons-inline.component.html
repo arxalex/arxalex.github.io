@@ -1,3 +1,5 @@
-@for (button of buttons; track button) {
-  <app-button-cta [button]="button"/>
-}
+<div class="buttons-row">
+  @for (button of buttons; track button.link) {
+    <app-button-cta [button]="button"/>
+  }
+</div>
