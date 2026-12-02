@@ -16,6 +16,11 @@
         <span class="about-contact-label">{{ i18n.t().aboutContactLabel }}</span>
         <a href="mailto:info@arxalex.com" class="about-email">info&#64;arxalex.com</a>
       </div>
+
+      <div class="about-contact">
+        <span class="about-contact-label">{{ i18n.t().navOffer }}</span>
+        <a routerLink="/offer" class="about-email">{{ i18n.lang() === 'uk' ? 'Договір оферти та реквізити' : 'Offer & Seller Details' }}</a>
+      </div>
     </article>
   </div>
 </section>

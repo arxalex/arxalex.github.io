@@ -1,0 +1,126 @@
+.offer-section {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.offer-wrap {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.16s ease;
+
+  &:hover {
+    color: var(--text-primary);
+  }
+}
+
+.offer-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 1.375rem;
+  padding: 2.25rem;
+  box-shadow: 0 1px 2px rgba(42, 41, 15, 0.03), 0 8px 24px rgba(42, 41, 15, 0.04);
+}
+
+.offer-title {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+.offer-subtitle {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin-bottom: 1.75rem;
+}
+
+.offer-block {
+  margin-bottom: 1.4rem;
+
+  h2 {
+    font-size: 1.05rem;
+    line-height: 1.35;
+    margin-bottom: 0.45rem;
+  }
+
+  p {
+    font-size: 0.925rem;
+    line-height: 1.65;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.seller-details {
+  margin-top: 1.75rem;
+  padding: 1.25rem 1.35rem;
+  border-radius: 1rem;
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border-hairline);
+
+  h2 {
+    font-size: 1.05rem;
+    margin-bottom: 0.85rem;
+  }
+}
+
+.details-list {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.details-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  font-size: 0.9rem;
+
+  dt {
+    color: var(--text-secondary);
+    font-weight: 500;
+  }
+
+  dd {
+    margin: 0;
+    color: var(--text-primary);
+    font-weight: 600;
+    text-align: right;
+  }
+
+  a {
+    color: var(--accent-text);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .offer-card {
+    padding: 1.5rem;
+  }
+
+  .details-row dd {
+    text-align: left;
+  }
+}

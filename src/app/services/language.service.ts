@@ -19,6 +19,7 @@ interface Translations {
   switchLangAria: string;
   navApps: string;
   navAbout: string;
+  navOffer: string;
   aboutHeading: string;
   aboutLead: string;
   aboutBody: string;
@@ -42,6 +43,7 @@ const DICTIONARY: Record<Lang, Translations> = {
     switchLangAria: 'Switch language',
     navApps: 'Apps',
     navAbout: 'About',
+    navOffer: 'Public Offer',
     aboutHeading: 'About',
     aboutLead: 'Oleksandr Yushchenko — independent software engineer building simple, practical web and mobile apps.',
     aboutBody: 'This site is a minimal directory of products and tools I build — from engineering planners and inventory systems to everyday mobile utilities and party games. No clutter, just apps.',
@@ -67,6 +69,7 @@ const DICTIONARY: Record<Lang, Translations> = {
     switchLangAria: 'Змінити мову',
     navApps: 'Застосунки',
     navAbout: 'Про мене',
+    navOffer: 'Публічна оферта',
     aboutHeading: 'Про мене',
     aboutLead: 'Олександр Ющенко — незалежний розробник, який створює прості та практичні веб і мобільні застосунки.',
     aboutBody: 'Цей сайт — мінімалістичний каталог моїх продуктів та інструментів: від інженерних проєктувальників і систем обліку до повсякденних мобільних застосунків та ігор. Нічого зайвого — лише застосунки.',

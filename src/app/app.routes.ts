@@ -11,6 +11,10 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/about/about-page.component').then(m => m.AboutPage)
   },
   {
+    path: 'offer',
+    loadComponent: () => import('./pages/offer/offer-page.component').then(m => m.OfferPage)
+  },
+  {
     path: '**',
     redirectTo: ''
   }
